@@ -176,6 +176,7 @@ export default function ProjectForm({ initialData, projectId }: ProjectFormProps
               className={inputClass}
             >
               <option value="Case Study">Case Study</option>
+              <option value="Company Work">Company Work</option>
               <option value="Personal Project">Personal Project</option>
               <option value="Client Work">Client Work</option>
               <option value="Open Source">Open Source</option>
